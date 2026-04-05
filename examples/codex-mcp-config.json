@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agent-memory": {
+      "command": "python3",
+      "args": [
+        "/home/zoom/.openclaw/workspace/agent-memory-bridge/mcp-server.py",
+        "--db",
+        "/home/zoom/.hermes/memory_store.db"
+      ]
+    }
+  }
+}
